@@ -92,10 +92,10 @@ $ tail -n 8 ~/ops/activity.log
 2026-11-28 05:17  MERGED  Tracend        #212 Website: rebuild the small-jobs cards as o…
 2026-11-28 03:52  PUSH    Tracend        1 push to cycle-coach
 2026-11-28 03:31  OPENED  Tracend        #212 Website: rebuild the small-jobs cards as o…
+2026-11-27 22:51  PUSH    Tracend        1 push to cycle-app
 2026-11-27 22:29  MERGED  Tracend        #210 Website: rebuild the landing page around t…
-2026-11-27 22:22  OPENED  Tracend        #211 Cycle support 3/3: Coach knows the cycle
 
-# synced 2026-11-28 13:39 IST · 30d: 158 public events across 1 repo
+# synced 2026-11-29 13:15 IST · 30d: 159 public events across 1 repo
 ```
 <!-- activity:end -->
 
