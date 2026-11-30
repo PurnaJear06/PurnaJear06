@@ -86,16 +86,16 @@ My rule for every AI system I ship: **the model interprets, deterministic code c
 <!-- activity:start -->
 ```text
 $ tail -n 8 ~/ops/activity.log
+2026-11-28 05:18  PUSH    Tracend        5 pushes across 3 branches
 2026-11-28 05:18  MERGED  Tracend        #211 Cycle support 3/3: Coach knows the cycle
 2026-11-28 05:18  MERGED  Tracend        #209 Cycle in the app
 2026-11-28 05:18  MERGED  Tracend        #208 Cycle support v1, PR 1: cycle data foundat…
 2026-11-28 05:17  MERGED  Tracend        #212 Website: rebuild the small-jobs cards as o…
-2026-11-28 03:52  PUSH    Tracend        1 push to cycle-coach
 2026-11-28 03:31  OPENED  Tracend        #212 Website: rebuild the small-jobs cards as o…
-2026-11-27 22:51  PUSH    Tracend        1 push to cycle-app
+2026-11-27 22:29  PUSH    Tracend        7 pushes across 4 branches
 2026-11-27 22:29  MERGED  Tracend        #210 Website: rebuild the landing page around t…
 
-# synced 2026-11-29 13:15 IST · 30d: 159 public events across 1 repo
+# synced 2026-11-30 14:16 IST · 30d: 106 public events across 1 repo
 ```
 <!-- activity:end -->
 
